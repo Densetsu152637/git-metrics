@@ -3,7 +3,7 @@ cabal-version:       2.2
 name:                git-api
 version:             0.1.0.0
 homepage:            https://github.com/Densetsu152637/Git-Metrics-Haskell#readme
-license:             BSD-3-Clause
+license:             LicenseRef-AGPL-3.0-No-AI
 license-file:        LICENSE
 author:              Nicholas Bisset
 maintainer:          nicholas.bisset.1000@gmail.com
